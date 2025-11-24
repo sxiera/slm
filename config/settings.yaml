@@ -1,0 +1,18 @@
+system:
+  n_threads: 8
+  n_gpu_layers: 0  
+  n_ctx: 1024
+  n_batch: 1024
+  max_tokens: 256
+
+models:
+  llm_path: 
+    phi-3.5: "models/llm/phi-3.5-mini-instruct-q4_k_m.gguf"
+    qwen-2.5: "models/llm/qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf"
+
+  embedding_path: "sentence-transformers/all-MiniLM-L6-v2"
+  vision_path: "models/llm/Qwen2-VL-2B-Instruct-Q4_K_M.gguf" 
+
+vector_store:
+  persist_directory: "data/chroma_db"
+  collection_name: "petro_knowledge"

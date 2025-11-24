@@ -1,0 +1,6 @@
+llama-cpp-python>=0.2.80 # The core engine 
+chromadb>=0.5.0 # Database 
+pandas # Data handling 
+scipy # For interpolation 
+pyyaml # Config management
+sentence-transformers # For embeddings

@@ -1,0 +1,44 @@
+# System files
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Models - ignore LLM and embedding models
+models/llm/*
+models/embeddings/*
+models/.cache/*
+
+# Source code - keep folder but ignore contents
+src/*
+!src/.gitkeep
+
+# Data - keep folder but ignore contents
+data/*
+!data/.gitkeep
+
+# CLI - keep folder but ignore contents
+cli/*
+!cli/.gitkeep
+
+# Other Python files (keep only naive-llm.py)
+main.py
+
+# Logs and temporary files
+*.log
+*.tmp
+.cache/
